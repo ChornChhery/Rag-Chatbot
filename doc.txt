@@ -1,0 +1,10 @@
+1. Step up project
+
+On Linux:
+_ python3 -m venv .venv
+
+2. Activate venv:
+_ source .venv/bin/activate
+
+3. Initialize Project
+_ uv init .
